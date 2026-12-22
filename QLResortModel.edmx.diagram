@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="db65ad149b424430a6120a2a067b2138" Name="Diagram1" ZoomLevel="90">
+        <EntityTypeShape EntityType="ResortManagementDBModel.ChiTietDatPhong" Width="1.75" PointX="8.25" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.ChiTietHoaDon" Width="1.5" PointX="18" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.DatPhong" Width="1.5" PointX="3" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.DichVu" Width="1.5" PointX="13.5" PointY="11" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.HoaDon" Width="1.5" PointX="12.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.KhachHang" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.LoaiDichVu" Width="1.5" PointX="11.25" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.LoaiPhong" Width="1.5" PointX="3.75" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.LuuTru" Width="1.875" PointX="10.5" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.NhanVien" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.Phong" Width="1.5" PointX="6" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.Quyen" Width="1.5" PointX="1.5" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.SuDungDichVu" Width="1.5" PointX="15.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.TaiKhoan" Width="1.5" PointX="6" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.ThanhToan" Width="1.5" PointX="15" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.VaiTro" Width="1.5" PointX="6.875" PointY="11.375" IsExpanded="true" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ChiTietDatPhong_DatPhong" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ChiTietDatPhong_Phong" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_LuuTru_ChiTietDatPhong" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ChiTietHoaDon_HoaDon" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ChiTietHoaDon_SuDungDichVu" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_DatPhong_KhachHang" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_DatPhong_NhanVien" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_DichVu_LoaiDichVu" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_SuDungDichVu_DichVu" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_HoaDon_LuuTru" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_HoaDon_NhanVien" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ThanhToan_HoaDon" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_Phong_LoaiPhong" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_LuuTru_NhanVienCheckIn" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_LuuTru_NhanVienCheckOut" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_SuDungDichVu_LuuTru" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_SuDungDichVu_NhanVien" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_TaiKhoan_NhanVien" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_ThanhToan_NhanVien" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_TaiKhoan_VaiTro" ManuallyRouted="false" />
+        <AssociationConnector Association="ResortManagementDBModel.PhanQuyen" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ResortManagementDBModel.PhanQuyen" Width="1.5" PointX="4" PointY="12.5" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_PhanQuyen_Quyen" />
+        <AssociationConnector Association="ResortManagementDBModel.FK_PhanQuyen_VaiTro" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
